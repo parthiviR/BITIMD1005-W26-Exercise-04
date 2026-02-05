@@ -1,0 +1,162 @@
+/* CSS VARIABLES */
+/* Define your color theme here. Change these to customize your card! */
+:root {
+  /*
+    TASK 1: Define your CSS variables
+    --primary-color (main accent color)
+    --secondary-color (secondary accent)
+    --background-color (card background)
+    --text-color (main text)
+    --glow-color (for the glow effect)
+  */
+}
+
+/* BASE STYLES  */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #3737c4, #16213e);
+}
+
+main {
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 40px;
+}
+
+/* THE CARD */
+.card {
+  /*
+    TASK 2: Style the card and add TRANSITIONS
+    - Use your CSS variables for background-color
+    - Add padding, border-radius
+    - Add a box-shadow
+    - Add transition for: transform, box-shadow (0.3s ease)
+  */
+  width: 280px;
+  position: relative;
+}
+
+.card:hover {
+  /*
+    TASK 3: Add hover effects
+    - transform: translateY (move up) and scale (grow slightly)
+    - box-shadow: make it bigger/more dramatic
+  */
+}
+
+/* THE BADGE */
+.badge {
+  /*
+    TASK 4: Style the badge and use Z-INDEX
+    - Position it in the top-right corner (position: absolute, top, right)
+    - Give it a background color (use your variable)
+    - Add padding, border-radius, font-size
+    - Use z-index to make sure it stays on top
+  */
+}
+
+/* THE GLOW EFFECT */
+.glow {
+  /*
+    TASK 5: Create the glow element
+    - Position: absolute, cover the whole card (top, left, right, bottom: 0)
+    - Use your --glow-color variable
+    - border-radius to match the card
+    - z-index: -1 (behind the card content)
+    - opacity: 0 (hidden by default)
+    - Add transition for opacity
+  */
+}
+
+.card:hover .glow {
+  /*
+    TASK 6: Show glow on hover
+    - opacity: 1
+    - Add box-shadow with blur and spread using your glow color
+  */
+}
+
+/* THE AVATAR */
+.avatar {
+  font-size: 4rem;
+  margin-bottom: 10px;
+  /*
+    TASK 7: Add a floating ANIMATION to the avatar
+    - Use the animation property
+    - Reference the @keyframes float (defined below)
+    - Duration: 3s, infinite, ease-in-out
+  */
+}
+
+/*
+  TASK 8: Create the float keyframes
+  - 0%: translateY(0)
+  - 50%: translateY(-10px)
+  - 100%: translateY(0)
+*/
+@keyframes float {
+
+}
+
+/* CARD TEXT */
+.card h2 {
+  margin: 0 0 5px 0;
+  /*
+    Use your --text-color variable
+  */
+}
+
+.role {
+  margin: 0 0 15px 0;
+  font-size: 0.9rem;
+  /*
+    Use your --primary-color variable
+  */
+}
+
+.bio {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* THE BUTTON */
+button {
+  /*
+    TASK 9: Style the button with TRANSITIONS
+    - Use your CSS variables for colors
+    - Add padding, border-radius, border
+    - Add transition for: background-color, transform (0.2s ease)
+    - cursor: pointer
+  */
+}
+
+button:hover {
+  /*
+    TASK 10: Button hover effects
+    - Change background-color
+    - Add a small transform: scale
+  */
+}
+
+/* BONUS CHALLENGES */
+/*
+  If you finish early, try these:
+
+  BONUS 1: Add a pulsing animation to the badge
+  BONUS 2: Make the button have a shake animation on hover
+*/
