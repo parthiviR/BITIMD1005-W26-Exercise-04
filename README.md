@@ -1,4 +1,4 @@
-# Exercise 10 - Animated Profile Card
+# Exercise 4 - Animated Profile Card
 
 Build an animated, interactive profile card using CSS transitions, animations, variables, and z-index.
 
